@@ -1,0 +1,72 @@
+/* Custom styles to complement Bootstrap */
+body {
+    background-color: #f8f9fa;
+}
+
+header h1 {
+    font-size: 28px;
+    margin: 0;
+}
+
+.card {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.card-title {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+/* Custom button hover effects */
+.btn {
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Table customizations */
+.table-responsive {
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+table tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+/* Form customizations */
+.form-control:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 0.2rem rgba(0,123,255,.25);
+}
+
+/* Order items in checkout */
+#order-items p {
+    margin-bottom: 10px;
+    padding: 10px;
+    background-color: #f8f9fa;
+    border-radius: 5px;
+}
+
+#order-items button {
+    margin-left: 10px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 24px;
+    }
+    
+    .container {
+        padding: 15px;
+    }
+}
+
+/* Loading animation for buttons */
+.btn:active {
+    transform: translateY(0);
+}
